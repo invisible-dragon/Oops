@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="这片领地暂未开放，Furwall 暂时无法在此地区访问">
+  <title>Furwall - 这片领地暂未开放</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="lang-switcher">
+        <button class="lang-switcher__btn" id="langBtn">
+          <span class="lang-switcher__current" id="currentLang">English</span>
+          <svg class="lang-switcher__arrow" width="12" height="6" viewBox="0 0 12 6" fill="none">
+            <path d="M1 1L6 5L11 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <ul class="lang-switcher__menu" id="langMenu">
+          <li><button class="lang-switcher__item" data-lang="zh">简体中文</button></li>
+          <li><button class="lang-switcher__item" data-lang="zh-tw">繁體中文</button></li>
+          <li><button class="lang-switcher__item" data-lang="en">English</button></li>
+          <li><button class="lang-switcher__item" data-lang="ja">日本語</button></li>
+          <li><button class="lang-switcher__item" data-lang="fr">Français</button></li>
+          <li><button class="lang-switcher__item" data-lang="es">Español</button></li>
+          <li><button class="lang-switcher__item" data-lang="ru">Русский</button></li>
+        </ul>
+      </div>
+      <span class="header__brand">Furwall</span>
+    </header>
+
+    <main class="main">
+      <section class="hero">
+        <img class="hero__logo" src="assets/logo.png" alt="Furwall">
+
+        <h1 class="hero__title" data-i18n="title">🦊The wall has been blocked</h1>
+
+        <p class="hero__desc" data-i18n="desc">
+          Sorry, Furwall is not available in this region.<br>
+          We are working to expand our service area. See you soon!
+        </p>
+
+        <a class="hero__cta" href="about.html" data-i18n="cta">Learn more &gt;</a>
+      </section>
+    </main>
+
+    <script>
+      const translations = {
+        zh: {
+          title: '🦊这里有一堵无形的墙',
+          desc: '很抱歉，这里暂时还不能访问 Furwall。<br>我们会继续扩展服务范围，期待不久后在这里与你相遇！',
+          cta: '了解更多 &gt;'
+        },
+        'zh-tw': {
+          title: '🦊這裡有一堵無形的牆',
+          desc: '很抱歉，這裡暫時還不能訪問 Furwall。<br>我們會繼續擴展服務範圍，期待不久後在這裡與你相遇！',
+          cta: '了解更多 &gt;'
+        },
+        en: {
+          title: '🦊The wall has been blocked',
+          desc: 'Sorry, Furwall is not available in this region.<br>We are working to expand our service area. See you soon!',
+          cta: 'Learn more &gt;'
+        },
+        ja: {
+          title: '🦊目には見えない壁があります',
+          desc: '申し訳ございませんが、Furwall は現在この地域ではご利用いただけません。<br>サービス範囲の拡大を続けていますので、ぜひまたお越しください！',
+          cta: '詳しく見る &gt;'
+        },
+        fr: {
+          title: '🦊Un mur invisible se dresse ici',
+          desc: 'Désolé, Furwall n\'est pas encore disponible dans cette région.<br>Nous étendons progressivement notre couverture. À bientôt !',
+          cta: 'En savoir plus &gt;'
+        },
+        es: {
+          title: '🦊Hay un muro invisible aquí',
+          desc: 'Lo sentimos, Furwall no está disponible en esta región.<br>Seguimos ampliando nuestro alcance. ¡Nos vemos pronto!',
+          cta: 'Saber más &gt;'
+        },
+        ru: {
+          title: '🦊Здесь невидимая стена',
+          desc: 'К сожалению, Furwall пока недоступен в этом регионе.<br>Мы продолжаем расширять зону обслуживания. До скорой встречи!',
+          cta: 'Подробнее &gt;'
+        }
+      };
+
+      const langLabels = {
+        'zh': '简体中文',
+        'zh-tw': '繁體中文',
+        'en': 'English',
+        'ja': '日本語',
+        'fr': 'Français',
+        'es': 'Español',
+        'ru': 'Русский'
+      };
+
+      const langBtn = document.getElementById('langBtn');
+      const langMenu = document.getElementById('langMenu');
+      const currentLangEl = document.getElementById('currentLang');
+
+      let currentLang = localStorage.getItem('furwall_lang') || 'en';
+
+      function setLanguage(lang) {
+        currentLang = lang;
+        localStorage.setItem('furwall_lang', lang);
+        const texts = translations[lang];
+        
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+          const key = el.getAttribute('data-i18n');
+          if (texts[key]) {
+            el.innerHTML = texts[key];
+          }
+        });
+
+        currentLangEl.textContent = langLabels[lang] || lang;
+        closeMenu();
+      }
+
+      function toggleMenu() {
+        const isOpen = langMenu.classList.contains('open');
+        if (isOpen) {
+          closeMenu();
+        } else {
+          openMenu();
+        }
+      }
+
+      function openMenu() {
+        langMenu.classList.add('open');
+        langBtn.setAttribute('aria-expanded', 'true');
+      }
+
+      function closeMenu() {
+        langMenu.classList.remove('open');
+        langBtn.setAttribute('aria-expanded', 'false');
+      }
+
+      langBtn.addEventListener('click', toggleMenu);
+
+      document.querySelectorAll('.lang-switcher__item').forEach(item => {
+        item.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const lang = item.getAttribute('data-lang');
+          if (lang !== currentLang) {
+            setLanguage(lang);
+          }
+        });
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!e.target.closest('.lang-switcher')) {
+          closeMenu();
+        }
+      });
+
+      // 初始化当前语言
+      setLanguage(currentLang);
+    </script>
+
+    <footer class="footer">
+      <p class="footer__copy">&copy; 2022-NOW Furwall. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>

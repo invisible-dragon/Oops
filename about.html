@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Furwall - 服务范围说明</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/about.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="lang-switcher">
+        <button class="lang-switcher__btn" id="langBtn">
+          <span class="lang-switcher__current" id="currentLang">简体中文</span>
+          <svg class="lang-switcher__arrow" width="12" height="6" viewBox="0 0 12 6" fill="none">
+            <path d="M1 1L6 5L11 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <ul class="lang-switcher__menu" id="langMenu">
+          <li><button class="lang-switcher__item" data-lang="zh">简体中文</button></li>
+          <li><button class="lang-switcher__item" data-lang="zh-tw">繁體中文</button></li>
+          <li><button class="lang-switcher__item" data-lang="en">English</button></li>
+          <li><button class="lang-switcher__item" data-lang="ja">日本語</button></li>
+          <li><button class="lang-switcher__item" data-lang="fr">Français</button></li>
+          <li><button class="lang-switcher__item" data-lang="es">Español</button></li>
+          <li><button class="lang-switcher__item" data-lang="ru">Русский</button></li>
+        </ul>
+      </div>
+      <a class="header__brand" href="index.html">Furwall</a>
+    </header>
+
+    <main class="main main--about">
+      <article class="article">
+        <h1 class="article__title" data-i18n="title">Furwall 服务范围说明</h1>
+
+        <p class="article__lead" data-i18n="lead">感谢您访问 Furwall。</p>
+
+        <p data-i18n="p1">为了持续提供稳定、安全、优质的社区服务，目前 Furwall 仅在中国大陆地区开展相关服务。</p>
+
+        <p data-i18n="p2">由于不同地区的网络环境、服务成本及相关管理要求存在差异，为保障社区访问体验与平台长期稳定运行，我们暂未向中国大陆以外地区开放服务。</p>
+
+        <p data-i18n="p3">这一调整主要基于以下考虑：</p>
+
+        <h2 class="article__h2" data-i18n="h2_1">稳定的服务体验</h2>
+        <p data-i18n="p4">Furwall 致力于为用户提供流畅的作品分享与兴趣交流体验。</p>
+        <p data-i18n="p5">针对不同地区的网络访问情况，我们需要合理规划服务器资源与带宽配置，避免因跨区域访问带来的延迟、加载缓慢等问题，让已开放地区的用户能够获得更稳定的使用体验。</p>
+
+        <h2 class="article__h2" data-i18n="h2_2">合规的社区环境</h2>
+        <p data-i18n="p6">作为一个面向兴趣爱好的交流社区，Furwall 重视健康、有序的社区生态建设。</p>
+        <p data-i18n="p7">我们会根据服务范围及相关要求进行必要的运营管理，持续优化内容审核、安全保障及风险控制措施，减少异常访问与非法流量对社区环境造成的影响。</p>
+
+        <p data-i18n="p8">感谢您的理解与支持。</p>
+        <p data-i18n="p9">Furwall 将持续完善产品体验，为用户提供更舒适、更安心的兴趣交流空间。</p>
+        <p data-i18n="p10">期待未来在条件允许的情况下，与更多地区的用户见面。</p>
+
+        <p class="article__sign" data-i18n="sign">龙崖社 Ronjar</p>
+
+        <a class="article__back" href="index.html" data-i18n="back">&lt; 返回上一页</a>
+      </article>
+    </main>
+
+    <script>
+      const translations = {
+        zh: {
+          title: 'Furwall 服务范围说明',
+          lead: '感谢您访问 Furwall。',
+          p1: '为了持续提供稳定、安全、优质的社区服务，目前 Furwall 仅在中国大陆地区开展相关服务。',
+          p2: '由于不同地区的网络环境、服务成本及相关管理要求存在差异，为保障社区访问体验与平台长期稳定运行，我们暂未向中国大陆以外地区开放服务。',
+          p3: '这一调整主要基于以下考虑：',
+          h2_1: '稳定的服务体验',
+          p4: 'Furwall 致力于为用户提供流畅的作品分享与兴趣交流体验。',
+          p5: '针对不同地区的网络访问情况，我们需要合理规划服务器资源与带宽配置，避免因跨区域访问带来的延迟、加载缓慢等问题，让已开放地区的用户能够获得更稳定的使用体验。',
+          h2_2: '合规的社区环境',
+          p6: '作为一个面向兴趣爱好的交流社区，Furwall 重视健康、有序的社区生态建设。',
+          p7: '我们会根据服务范围及相关要求进行必要的运营管理，持续优化内容审核、安全保障及风险控制措施，减少异常访问与非法流量对社区环境造成的影响。',
+          p8: '感谢您的理解与支持。',
+          p9: 'Furwall 将持续完善产品体验，为用户提供更舒适、更安心的兴趣交流空间。',
+          p10: '期待未来在条件允许的情况下，与更多地区的用户见面。',
+          sign: '龙崖社 Ronjar',
+          back: '&lt; 返回上一页'
+        },
+        'zh-tw': {
+          title: 'Furwall 服務範圍說明',
+          lead: '感謝您訪問 Furwall。',
+          p1: '為了持續提供穩定、安全、優質的社區服務，目前 Furwall 僅在中國大陸地區開展相關服務。',
+          p2: '由於不同地區的網絡環境、服務成本及相關管理要求存在差異，為保障社區訪問體驗與平台長期穩定運行，我們暫未向中國大陸以外地區開放服務。',
+          p3: '這一調整主要基於以下考慮：',
+          h2_1: '穩定的服務體驗',
+          p4: 'Furwall 致力於為用戶提供流暢的作品分享與興趣交流體驗。',
+          p5: '針對不同地區的網絡訪問情況，我們需要合理規劃服務器資源與帶寬配置，避免因跨區域訪問帶來的延遲、加載緩慢等問題，讓已開放地區的用戶能夠獲得更穩定的使用體驗。',
+          h2_2: '合規的社區環境',
+          p6: '作為一個面向興趣愛好的交流社區，Furwall 重視健康、有序的社區生態建設。',
+          p7: '我們會根據服務範圍及相關要求進行必要的運營管理，持續優化內容審核、安全保障及風險控制措施，減少異常訪問與非法流量對社區環境造成的影響。',
+          p8: '感謝您的理解與支持。',
+          p9: 'Furwall 將持續完善產品體驗，為用戶提供更舒適、更安心的興趣交流空間。',
+          p10: '期待未來在條件允許的情況下，與更多地區的用戶見面。',
+          sign: '龍崖社 Ronjar',
+          back: '&lt; 返回上一頁'
+        },
+        en: {
+          title: 'Furwall Service Scope Statement',
+          lead: 'Thank you for visiting Furwall.',
+          p1: 'In order to continuously provide a stable, secure and high-quality community service, Furwall currently operates only in mainland China.',
+          p2: 'Due to differences in network environments, service costs and relevant regulatory requirements across regions, we have not yet opened our service to areas outside mainland China, in order to protect the community experience and ensure the long-term stable operation of the platform.',
+          p3: 'This adjustment is mainly based on the following considerations:',
+          h2_1: 'A Stable Service Experience',
+          p4: 'Furwall is committed to providing users with a smooth experience for sharing works and exchanging interests.',
+          p5: 'Considering the network access conditions in different regions, we need to reasonably plan server resources and bandwidth configuration to avoid latency and slow loading caused by cross-regional access, so that users in already opened regions can enjoy a more stable experience.',
+          h2_2: 'A Compliant Community Environment',
+          p6: 'As a community for interest-based communication, Furwall values a healthy and orderly community ecosystem.',
+          p7: 'We will conduct necessary operational management according to the service scope and relevant requirements, continuously optimizing content review, security and risk control measures, and reducing the impact of abnormal access and illegal traffic on the community environment.',
+          p8: 'Thank you for your understanding and support.',
+          p9: 'Furwall will continue to improve the product experience and provide users with a more comfortable and secure space for interest-based communication.',
+          p10: 'We look forward to meeting users from more regions in the future when conditions permit.',
+          sign: 'Ronjar Studio',
+          back: '&lt; Back to previous page'
+        },
+        ja: {
+          title: 'Furwall サービス範囲について',
+          lead: 'Furwall をご利用いただきありがとうございます。',
+          p1: 'Furwall は、安定的かつ安全で高品質なコミュニティサービスを提供するため、現時点では中国本土地域のみを対象としてサービスを展開しております。',
+          p2: '各地域のネットワーク環境、サービスコストおよび関連管理要件には違いがあり、コミュニティのアクセス体験とプラットフォームの長期的な安定した運営を保障するため、中国本土以外の地域にはまだサービスを開放していません。',
+          p3: 'この調整は、主に以下の考慮に基づいています。',
+          h2_1: '安定したサービス体験',
+          p4: 'Furwall は、ユーザーにスムーズな作品共有と兴趣交流の体験を提供することを使命としています。',
+          p5: '各地域のネットワーク事情に応じて、サーバーリソースと帯域幅を適切に計画し、リージョンを越えたアクセスによる遅延や読み込みの遅さなどを避け、すでに開放されている地域のユーザーにより安定した体験を提供する必要があります。',
+          h2_2: 'コンプライアンスに準拠したコミュニティ環境',
+          p6: '兴趣ベースの交流コミュニティとして、Furwall は健全で秩序あるコミュニティエコシステムの構築を重視しています。',
+          p7: 'サービス範囲および関連要件に基づき必要な運営管理を行い、コンテンツ審査、セキュリティ対策、リスク管理を継続的に最適化し、異常アクセスや違法なトラフィックがコミュニティ環境に与える影響を軽減します。',
+          p8: 'ご理解とご支援に感謝いたします。',
+          p9: 'Furwall は製品体験を改善し続け、より快適で安心な兴趣交流の空間をユーザーに提供します。',
+          p10: '将来的に条件が整い、より多くの地域のユーザーの皆様とお会いできることを楽しみにしています。',
+          sign: 'ロンjarスタジオ',
+          back: '&lt; 前のページに戻る'
+        },
+        fr: {
+          title: 'Déclaration sur la portée du service Furwall',
+          lead: 'Merci de visiter Furwall.',
+          p1: 'Afin de fournir en continu un service communautaire stable, sécurisé et de haute qualité, Furwall n\'opère actuellement qu\'en Chine continentale.',
+          p2: 'En raison des différences d\'environnements réseau, de coûts de service et d\'exigences réglementaires entre les régions, nous n\'avons pas encore ouvert notre service aux zones situées en dehors de la Chine continentale, afin de préserver l\'expérience communautaire et d\'assurer le fonctionnement stable à long terme de la plateforme.',
+          p3: 'Cet ajustement repose principalement sur les considérations suivantes :',
+          h2_1: 'Une expérience de service stable',
+          p4: 'Furwall s\'engage à offrir aux utilisateurs une expérience fluide de partage d\'œuvres et d\'échanges autour de centres d\'intérêt.',
+          p5: 'Compte tenu des conditions d\'accès au réseau dans les différentes régions, nous devons planifier raisonnablement les ressources serveur et la bande passante afin d\'éviter les latences et les lenteurs de chargement dues aux accès interrégionaux, et permettre aux utilisateurs des régions déjà ouvertes de bénéficier d\'une expérience plus stable.',
+          h2_2: 'Un environnement communautaire conforme',
+          p6: 'En tant que communauté d\'échange par centres d\'intérêt, Furwall accorde une grande importance à la construction d\'un écosystème communautaire sain et ordonné.',
+          p7: 'Nous effectuerons la gestion opérationnelle nécessaire en fonction de la portée du service et des exigences pertinentes, en optimisant en permanence la modération du contenu, la sécurité et les mesures de contrôle des risques, afin de réduire l\'impact des accès anormaux et du trafic illégal sur l\'environnement communautaire.',
+          p8: 'Merci de votre compréhension et de votre soutien.',
+          p9: 'Furwall continuera à améliorer l\'expérience produit et à offrir aux utilisateurs un espace d\'échange plus confortable et plus rassurant.',
+          p10: 'Nous espérons, à l\'avenir, rencontrer les utilisateurs d\'autres régions lorsque les conditions le permettront.',
+          sign: 'Ronjar Studio',
+          back: '&lt; Retour à la page précédente'
+        },
+        es: {
+          title: 'Declaración sobre el alcance del servicio de Furwall',
+          lead: 'Gracias por visitar Furwall.',
+          p1: 'Para ofrecer de forma continua un servicio comunitario estable, seguro y de alta calidad, Furwall actualmente solo opera en China continental.',
+          p2: 'Debido a las diferencias en los entornos de red, los costos de servicio y los requisitos regulatorios entre regiones, aún no hemos abierto el servicio a zonas fuera de China continental, con el fin de proteger la experiencia de la comunidad y garantizar el funcionamiento estable a largo plazo de la plataforma.',
+          p3: 'Este ajuste se basa principalmente en las siguientes consideraciones:',
+          h2_1: 'Una experiencia de servicio estable',
+          p4: 'Furwall se compromete a brindar a los usuarios una experiencia fluida para compartir obras e intercambiar intereses.',
+          p5: 'Teniendo en cuenta las condiciones de acceso a la red en diferentes regiones, necesitamos planificar razonablemente los recursos del servidor y el ancho de banda para evitar la latencia y la carga lenta provocadas por el acceso entre regiones, y permitir que los usuarios de las regiones ya abiertas disfruten de una experiencia más estable.',
+          h2_2: 'Un entorno comunitario conforme',
+          p6: 'Como comunidad de comunicación basada en intereses, Furwall valora la construcción de un ecosistema comunitario saludable y ordenado.',
+          p7: 'Realizaremos la gestión operativa necesaria según el alcance del servicio y los requisitos pertinentes, optimizando continuamente la revisión de contenido, la seguridad y las medidas de control de riesgos, para reducir el impacto del acceso anormal y el tráfico ilegal en el entorno de la comunidad.',
+          p8: 'Gracias por su comprensión y apoyo.',
+          p9: 'Furwall seguirá mejorando la experiencia del producto y ofreciendo a los usuarios un espacio de comunicación más cómodo y seguro.',
+          p10: 'Esperamos conocer a usuarios de más regiones en el futuro, cuando las condiciones lo permitan.',
+          sign: 'Ronjar Studio',
+          back: '&lt; Volver a la página anterior'
+        },
+        ru: {
+          title: 'Информация о зоне обслуживания Furwall',
+          lead: 'Благодарим вас за посещение Furwall.',
+          p1: 'Чтобы обеспечивать стабильное, безопасное и качественное сообщество, Furwall в настоящее время работает только в материковом Китае.',
+          p2: 'Из-за различий в сетевых условиях, стоимости услуг и соответствующих нормативных требований в разных регионах мы пока не открыли обслуживание для территорий за пределами материкового Китая, чтобы обеспечить удобство сообщества и долгосрочную стабильную работу платформы.',
+          p3: 'Эта корректировка основана главным образом на следующих соображениях:',
+          h2_1: 'Стабильный опыт обслуживания',
+          p4: 'Furwall стремится предоставить пользователям удобную возможность делиться работами и общаться по интересам.',
+          p5: 'Учитывая особенности сетевого доступа в разных регионах, нам необходимо разумно планировать серверные ресурсы и пропускную способность, чтобы избежать задержек и медленной загрузки из-за межрегионального доступа, и обеспечить более стабильный опыт для пользователей в уже открытых регионах.',
+          h2_2: 'Соответствующее требованиям сообщество',
+          p6: 'Будучи сообществом для общения по интересам, Furwall придаёт большое значение созданию здоровой и упорядоченной экосистемы.',
+          p7: 'Мы будем осуществлять необходимое операционное управление в соответствии с зоной обслуживания и соответствующими требованиями, постоянно оптимизировать модерацию контента, безопасность и меры контроля рисков, чтобы уменьшить влияние аномального доступа и незаконного трафика на сообщество.',
+          p8: 'Спасибо за ваше понимание и поддержку.',
+          p9: 'Furwall продолжит совершенствовать продукт и предоставлять пользователям более комфортное и безопасное пространство для общения по интересам.',
+          p10: 'Мы надеемся в будущем, когда позволят условия, встретиться с пользователями из большего числа регионов.',
+          sign: 'Студия Ronjar',
+          back: '&lt; Вернуться на предыдущую страницу'
+        }
+      };
+
+      const langLabels = {
+        'zh': '简体中文',
+        'zh-tw': '繁體中文',
+        'en': 'English',
+        'ja': '日本語',
+        'fr': 'Français',
+        'es': 'Español',
+        'ru': 'Русский'
+      };
+
+      const langBtn = document.getElementById('langBtn');
+      const langMenu = document.getElementById('langMenu');
+      const currentLangEl = document.getElementById('currentLang');
+
+      let currentLang = localStorage.getItem('furwall_lang') || 'zh';
+
+      function setLanguage(lang) {
+        currentLang = lang;
+        localStorage.setItem('furwall_lang', lang);
+        const texts = translations[lang];
+        if (!texts) return;
+
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+          const key = el.getAttribute('data-i18n');
+          if (texts[key]) {
+            el.innerHTML = texts[key];
+          }
+        });
+
+        currentLangEl.textContent = langLabels[lang] || lang;
+        document.documentElement.lang = lang === 'zh' ? 'zh-CN' : (lang === 'zh-tw' ? 'zh-TW' : lang);
+        closeMenu();
+      }
+
+      function toggleMenu() {
+        const isOpen = langMenu.classList.contains('open');
+        if (isOpen) {
+          closeMenu();
+        } else {
+          openMenu();
+        }
+      }
+
+      function openMenu() {
+        langMenu.classList.add('open');
+        langBtn.setAttribute('aria-expanded', 'true');
+      }
+
+      function closeMenu() {
+        langMenu.classList.remove('open');
+        langBtn.setAttribute('aria-expanded', 'false');
+      }
+
+      langBtn.addEventListener('click', toggleMenu);
+
+      document.querySelectorAll('.lang-switcher__item').forEach(item => {
+        item.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const lang = item.getAttribute('data-lang');
+          if (lang !== currentLang) {
+            setLanguage(lang);
+          }
+        });
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!e.target.closest('.lang-switcher')) {
+          closeMenu();
+        }
+      });
+
+      // 初始化当前语言
+      setLanguage(currentLang);
+    </script>
+
+    <footer class="footer">
+      <p class="footer__copy">&copy; 2022-NOW Furwall. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
